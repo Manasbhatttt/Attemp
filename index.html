@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manas Bhatt - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Animated Background Canvas -->
+    <canvas id="animated-background"></canvas>
+
+    <!-- Header and Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">MANAS BHATT</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main content sections -->
+    <main>
+        <!-- Home Section (Hero) -->
+        <section id="home" class="section hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">HELLO THERE! <span class="wave-emoji">👋</span><br><span class="highlight">I'M MANAS BHATT.</span></h1>
+                <p class="hero-subtitle">A SOFTWARE ENGINEER WITH A KNACK FOR BUILDING INNOVATIVE SOLUTIONS.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">VIEW MY WORK</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img src="1a.jpg" alt="Manas Bhatt" class="hero-image">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <h2 class="section-title">ABOUT ME</h2>
+            <div class="about-content">
+                <p>
+                    I'm an aspiring Software Engineer with hands-on experience in full-stack web development, voice automation, and cloud technologies. Currently a student at Dev Bhoomi Uttarakhand University, I'm pursuing a Bachelor of Technology in Computer Science with a strong academic background.
+                </p>
+                <p>
+                    My professional journey includes a role as a Business Analyst & WordPress Developer Intern at CITIS EDUCON PVT., where I managed project execution and optimized websites. I am a Microsoft-certified professional in Azure Fundamentals, Azure AI Fundamentals, and more, with a proven track record in hackathon success, including a 2nd Runner-up position in Padmavyuha 2.0.
+                </p>
+                <p>
+                    I am passionate about exploring new technologies and am always seeking opportunities to contribute to projects that make a difference.
+                </p>
+            </div>
+        </section>
+        
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <h2 class="section-title">MY SKILLS</h2>
+            <div class="skills-grid">
+                <div class="skill-box" data-skill-name="Python"><i class="fab fa-python"></i></div>
+                <div class="skill-box" data-skill-name="Java"><i class="fab fa-java"></i></div>
+                <div class="skill-box" data-skill-name="C/C++"><i class="fas fa-c"></i></div>
+                <div class="skill-box" data-skill-name="PL/SQL"><i class="fas fa-database"></i></div>
+                <div class="skill-box" data-skill-name="HTML"><i class="fab fa-html5"></i></div>
+                <div class="skill-box" data-skill-name="CSS"><i class="fab fa-css3-alt"></i></div>
+                <div class="skill-box" data-skill-name="JavaScript"><i class="fab fa-js-square"></i></div>
+                <div class="skill-box" data-skill-name="WordPress"><i class="fab fa-wordpress-simple"></i></div>
+                <div class="skill-box" data-skill-name="Angular"><i class="fab fa-angular"></i></div>
+                <div class="skill-box" data-skill-name="Git"><i class="fab fa-git-alt"></i></div>
+                <div class="skill-box" data-skill-name="Power BI"><i class="fas fa-chart-bar"></i></div>
+                <div class="skill-box" data-skill-name="Azure"><i class="fab fa-microsoft"></i></div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <h2 class="section-title">MY PROJECTS</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1: Voice Assistant -->
+                <div class="project-card">
+                    <img src="Voice.gif" alt="Voice Assistant" class="project-image">
+                    <div class="project-info">
+                        <h3 class="project-title">Voice Assistant</h3>
+                        <p class="project-description">
+                            Python, Arduino, SpeechRecognition, pyttsx3
+                        </p>
+                        <a href="https://github.com/Manasbhatttt/VOICE-ASSISTANT-USING-PYTHON-AND-ARDUINO" target="_blank" class="btn btn-secondary project-github-btn">View on GitHub</a>
+                    </div>
+                </div>
+                <!-- Project Card 2: Weather App -->
+                <div class="project-card">
+                    <img src="Weather.gif" alt="Weather App" class="project-image">
+                    <div class="project-info">
+                        <h3 class="project-title">Weather App</h3>
+                        <p class="project-description">
+                            HTML, CSS, JavaScript, OpenWeatherMap API
+                        </p>
+                        <a href="https://github.com/Manasbhatttt/-Weather-App-Using-OpenWeatherMap-API" target="_blank" class="btn btn-secondary project-github-btn">View on GitHub</a>
+                    </div>
+                </div>
+                <!-- Project Card 3: Sentiment Analysis Tool -->
+                <div class="project-card">
+                    <img src="BLOOD.gif" alt="Blood Test Analysis" class="project-image">
+                    <div class="project-info">
+                        <h3 class="project-title">Blood Test Analysis</h3>
+                        <p class="project-description">
+                            Python, NLP
+                        </p>
+                        <a href="https://github.com/Manasbhatttt/Blood-Test-Report-Analyzer-API" target="_blank" class="btn btn-secondary project-github-btn">View on GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <h2 class="section-title">GET IN TOUCH</h2>
+            <form id="contact-form" class="contact-form" action="mailto:manasbhatt04@gmail.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Manas Bhatt. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/manas-bhatt-1a248226a/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/manasbhatttt" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
