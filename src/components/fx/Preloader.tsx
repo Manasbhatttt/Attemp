@@ -3,11 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { getLenis } from "@/components/providers/SmoothScroll";
+import { PORTRAIT } from "@/components/sections/home/hero/portrait/portraitAssets";
 import { markIntroDone } from "@/lib/intro";
 import { profile } from "@/content";
 
 const SEEN_KEY = "preloader-seen";
-const HERO_IMAGE = "/images/manas-cutout.webp";
+const HERO_IMAGE = PORTRAIT.src;
 // Six manga panels make up the curtain; they tear away one by one at the end.
 const PANELS = [
   "left-0 top-0 w-[38%] h-1/2",

@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-import Missions from "@/components/site/Missions";
-import PageHero from "@/components/site/PageHero";
-import Profile from "@/components/site/Profile";
+import PageHero from "@/components/common/PageHero";
+import Profile from "@/components/sections/about/Profile";
 import { profile } from "@/content";
 
 export const metadata: Metadata = {
   title: `About | ${profile.name}`,
-  description: `About ${profile.name}: background, way of working and experience.`,
+  description: `About ${profile.name}: background and way of working.`,
 };
 
 export default function AboutPage() {
@@ -14,7 +13,6 @@ export default function AboutPage() {
     <>
       <PageHero kanji="人" title="About" lead={profile.tagline} />
       <Profile />
-      <Missions />
     </>
   );
 }

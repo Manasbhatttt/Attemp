@@ -1,14 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import { Dela_Gothic_One, IBM_Plex_Mono, Shippori_Mincho_B1, Yuji_Syuku, Zen_Kaku_Gothic_New } from "next/font/google";
 import "./globals.css";
-import ClickSpark from "@/components/ClickSpark";
+import ClickSpark from "@/components/reactbits/ClickSpark";
 import Cursor from "@/components/fx/Cursor";
 import { PageTransitionProvider } from "@/components/fx/PageTransition";
 import Preloader from "@/components/fx/Preloader";
 import SmoothScroll from "@/components/providers/SmoothScroll";
-import Contact from "@/components/site/Contact";
-import Footer from "@/components/site/Footer";
-import Nav from "@/components/site/Nav";
+import Footer from "@/components/layout/footer/Footer";
+import Nav from "@/components/layout/nav/Nav";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { profile } from "@/content";
 
@@ -71,7 +70,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <ClickSpark sparkColor={["#e0303f", "#ff5a1f"]} sparkSize={11} sparkRadius={24} sparkCount={9} shape="streak">
                 <Nav />
                 <main>{children}</main>
-                <Contact />
                 <Footer />
               </ClickSpark>
             </PageTransitionProvider>

@@ -1,16 +1,18 @@
-import EnsoSection from "@/components/site/EnsoSection";
-import FeaturedWork from "@/components/site/FeaturedWork";
-import Hero from "@/components/site/Hero";
-import Jutsu from "@/components/site/Jutsu";
-import Marquee from "@/components/site/Marquee";
-import Statement from "@/components/site/Statement";
+import CurrentWork from "@/components/sections/home/CurrentWork";
+import SignatureSection from "@/components/sections/home/SignatureSection";
+import FeaturedWork from "@/components/sections/home/FeaturedWork";
+import Hero from "@/components/sections/home/hero/Hero";
+import Jutsu from "@/components/sections/home/jutsu/Jutsu";
+import Marquee from "@/components/sections/home/Marquee";
+import Statement from "@/components/sections/home/Statement";
 
 export default function Home() {
   return (
     <>
       <Hero />
-      <EnsoSection />
+      <SignatureSection />
       <Statement />
+      <CurrentWork />
       <Marquee />
       <Jutsu />
       <FeaturedWork />

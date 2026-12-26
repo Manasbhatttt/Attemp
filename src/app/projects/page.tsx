@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Arsenal from "@/components/site/Arsenal";
-import PageHero from "@/components/site/PageHero";
+import Arsenal from "@/components/sections/projects/Arsenal";
+import PageHero from "@/components/common/PageHero";
 import { profile } from "@/content";
 
 export const metadata: Metadata = {

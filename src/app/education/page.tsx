@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import EducationPath from "@/components/site/EducationPath";
-import PageHero from "@/components/site/PageHero";
+import EducationPath from "@/components/sections/education/EducationPath";
+import PageHero from "@/components/common/PageHero";
 import { profile } from "@/content";
 
 export const metadata: Metadata = {
